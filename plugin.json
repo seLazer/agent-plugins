@@ -1,0 +1,10 @@
+{
+  "name": "personal-skills",
+  "description": "Personal GitHub Copilot CLI skills: workflow capture, fleet orchestration, and skill promotion.",
+  "version": "0.1.0",
+  "author": {
+    "name": "seLazer"
+  },
+  "repository": "https://github.com/seLazer/agent-plugins",
+  "skills": "./"
+}
